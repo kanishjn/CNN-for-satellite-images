@@ -12,7 +12,6 @@ This repository contains a TensorFlow-based CNN experiment. The primary entry po
 - Data is not included in this repository; place datasets in a `data/` directory or point the notebook to your dataset location.
 
 ## Requirements
-- macOS (as the current environment shows)
 - Python 3.8+ (3.11 recommended)
 - pip
 - A virtual environment (one is provided at `tf_env/`) or use your own
